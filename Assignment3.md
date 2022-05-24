@@ -11,8 +11,8 @@ In dieser Aufgabe geht es um die Verarbeitung und Auswertung von Datenströmen. 
 Erstellen Sie das folgende Paper ein Review Log. Die Review Log Datei dazu finden Sie im Moodle. 
 - [Kafka: a Distributed Messaging System for Log Processing](https://notes.stephenholiday.com/Kafka.pdf)
 
-## Aufgabe 2: Log File Analyse
-Analysieren Sie ein Log File mit Hilfe von Spark. Die zugehörige Datei (nasa_aug95.csv) finden Sie im Moodle. Die Bearbeitung können Sie entweder lokal auf Ihrem Rechner oder mit Colab vornehmen. Als Grundlage können Sie das Jupyter Notebook NASA_Lab2 aus dem Moodle verwenden. Dort werden die einzelnen Aufgaben auch erläutert. 
+## Aufgabe 2: Twitter Streams
+Erstellen Sie einen Twitter Stream mit Hilfe der API Spark Structured Streaming. Als Grundlage können Sie dafür Jupyter Notebook TwitterAnalyse aus dem Moodle verwenden. Dort werden die einzelnen Aufgaben auch erläutert. 
 
 ## Aufgabe 3: Text Klassifikation des BBC Datensatzes 
 (Vorstellung der Aufgabe erfolgt am 02.05.2022, Bearbeitung im Praktikum am 05.05.2022) Sie erhalten ein Notebook, indem der Datensatz schon eingelesen wird. Sie sollen daraus dann: 
