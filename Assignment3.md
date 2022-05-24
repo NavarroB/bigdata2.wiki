@@ -1,11 +1,11 @@
-#  Spark
+#  Streaming
 
-In dieser Aufgabe geht es um die Verarbeitung und Auswertung von Daten mit Spark. Es gibt einen theoretischen Teil (Aufgabe 1) und zwei praktische Teile (Aufgabe 2 und Aufgabe 3). 
+In dieser Aufgabe geht es um die Verarbeitung und Auswertung von Datenströmen. Es gibt einen theoretischen Teil (Aufgabe 1) und zwei praktische Teile (Aufgabe 2 und Aufgabe 3). 
 
 ## Ziel: 
-- Wissen über RDD als Basis-Datenstruktur in Spark vertiefen
-- Spark Session anlegen, Datendatei einlesen und verarbeiten 
-- Maschine Learning Pipeline aufbauen (Clustering) 
+- Umgang mit Streaming Systemen
+- Erstellen und Transformation eines DStreams
+- Anwendung von Window Funktionen 
 
 ## Aufgabe 1: Paper Review
 Erstellen Sie das folgende Paper ein Review Log. Die Review Log Datei dazu finden Sie im Moodle. 
