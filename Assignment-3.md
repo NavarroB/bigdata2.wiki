@@ -15,6 +15,10 @@ Erstellen Sie das folgende Paper ein Review Log. Die Review Log Datei dazu finde
 ## Aufgabe 2: Twitter Streams
 Erstellen Sie einen Twitter Stream mit Hilfe der API Spark Structured Streaming. Als Grundlage können Sie dafür Jupyter Notebook TwitterAnalyse aus dem Moodle verwenden. Dort werden die einzelnen Aufgaben auch erläutert. 
 
+Wenn Sie mit Ihrem eigenen Twitter Account arbeiten möchten, müssen Sie einen Developer Account beantragen: 
+- [Developer Account](https://developer.twitter.com/en/portal/dashboard)
+- Zusätzlich müssen Sie im Notebook das Skript, mit dem die CSV Daten in den Ordner `dir` geschrieben werden, austauschen. Eine Anleitung dazu wird noch zur Verfügung gestellt. 
+
 ## Aufgabe 3: Kafka
 Bearbeiten Sie das folgende [Creating a streaming data pipeline with Apache Kafka](https://google.qwiklabs.com/focuses/11809?parent=catalog). 
 Stellen Sie als Ergebnis einen Screenshot mit Session Completed und Ihrer Session ID in das Moodle. 
