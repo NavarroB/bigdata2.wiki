@@ -15,7 +15,7 @@ Erstellen Sie das folgende Paper ein Review Log. Die Review Log Datei dazu finde
 ## Aufgabe 2: Twitter Streams
 Erstellen Sie einen Twitter Stream mit Hilfe der API Spark Structured Streaming. Als Grundlage können Sie dafür Jupyter Notebook TwitterAnalyse aus dem Moodle verwenden. Dort werden die einzelnen Aufgaben auch erläutert. 
 
-Alternative: 
+**Alternative: **
 Wenn Sie mit Ihrem eigenen Twitter Account arbeiten möchten, müssen Sie einen Developer 
 Account beantragen:
 - Erstellen einer App und eines Bearer Tokens. [Twitter Hilfe](https://developer.twitter.com/en/docs/tutorials/getting-started-with-the-account-activity-api)  (unter What you need to get started)
